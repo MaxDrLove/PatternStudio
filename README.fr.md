@@ -1,6 +1,6 @@
 # PatternStudio
 
-[Retour à l’accueil du projet](README.md) · [Page d’accueil GitHub Pages](docs/index.html)
+[Retour à l’accueil du projet](README.md) · [Site en anglais et captures d’écran](https://maxdrlove.github.io/PatternStudio/)
 
 PatternStudio est un espace de travail Windows pour le patronage et les ateliers
 de couture. Tracez et graduez vos patrons, préparez la coupe et produisez des

@@ -2,7 +2,7 @@
 
 **Du patron à l’atelier : concevez, essayez et préparez vos vêtements dans une application Windows.**
 
-[Guide en français](README.fr.md) · [Source de la page GitHub Pages](docs/index.html) · [Intelligence artificielle](#intelligence-artificielle)
+[Site en anglais et captures d’écran](https://maxdrlove.github.io/PatternStudio/) · [Guide en français](README.fr.md) · [Intelligence artificielle](#intelligence-artificielle)
 
 PatternStudio réunit le patronage, l’essayage et la préparation de la production. Les patrons, matières, notes et stocks sont sauvegardés dans un fichier `.patproj`. L’application fonctionne localement, sans compte ni serveur requis.
 

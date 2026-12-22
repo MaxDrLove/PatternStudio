@@ -1,0 +1,19 @@
+Aviso de privacidad de PatternStudio
+
+PatternStudio se ejecuta en su PC con Windows. La aplicación suministrada no requiere una cuenta, no muestra anuncios, no envía datos analíticos al editor ni sube sus diseños automáticamente.
+
+Archivos locales
+
+Un proyecto puede contener un taller completo: patrones, medidas corporales, nombres y datos de contacto de clientes, notas de prueba, fotos, mallas importadas, información de proveedores, historial del proyecto y adjuntos. Todo se guarda junto en el archivo del proyecto. Los roles locales son controles de flujo de trabajo, no cifrado. Guarde los archivos privados en una carpeta protegida. Cualquier persona que reciba un proyecto podría leer todo su contenido, incluidos los diseños inactivos y las revisiones anteriores.
+
+Compartir y eliminar
+
+Revise los archivos antes de compartirlos, exportarlos o imprimirlos. Las exportaciones de biblioteca incluyen medidas y pueden incluir fichas de clientes si selecciona esa opción. Las impresiones, descargas, informes, presentaciones y copias de seguridad son copias independientes. Elimine los archivos y copias que ya no necesite, incluidas las copias en carpetas sincronizadas y en la Papelera de reciclaje. Desinstalar la aplicación no borra los documentos guardados fuera de ella.
+
+Acceso a la red
+
+Los ejemplos de temporada se incluyen localmente. Si elige Importar desde URL en el Moodboard, la aplicación solicita una imagen a la dirección HTTPS indicada. Ese sitio puede recibir su dirección IP, la URL solicitada e información del navegador. La solicitud omite credenciales y referente y no incluye su proyecto. Use imágenes locales para evitar esa solicitud.
+
+Windows y el runtime Microsoft Edge WebView2 pueden mantener cachés, buscar actualizaciones o recopilar diagnósticos según la configuración del sistema y la declaración de privacidad de Microsoft: https://privacy.microsoft.com/privacystatement. Ningún servicio externo de IA, publicación o sincronización está activado en la versión suministrada. Las integraciones instaladas por separado pueden tener sus propias prácticas de datos.
+
+Este aviso es una traducción; en caso de discrepancia prevalece la versión en inglés.

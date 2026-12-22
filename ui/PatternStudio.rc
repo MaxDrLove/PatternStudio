@@ -1,0 +1,30 @@
+#include <windows.h>
+
+101 ICON "Assets\\PatternStudio.ico"
+102 RCDATA "studio\\fr-FR.json"
+104 RCDATA "studio\\es-ES.json"
+105 RCDATA "studio\\de-DE.json"
+
+1 VERSIONINFO
+FILEVERSION 1,2,1,0
+PRODUCTVERSION 1,2,1,0
+FILEOS VOS_NT_WINDOWS32
+FILETYPE VFT_APP
+BEGIN
+    BLOCK "StringFileInfo"
+    BEGIN
+        BLOCK "040904b0"
+        BEGIN
+            VALUE "FileDescription", "PatternStudio garment design and pattern making"
+            VALUE "FileVersion", "1.2.1.0"
+            VALUE "InternalName", "PatternStudio"
+            VALUE "OriginalFilename", "PatternStudio.exe"
+            VALUE "ProductName", "PatternStudio"
+            VALUE "ProductVersion", "1.2.1.0"
+        END
+    END
+    BLOCK "VarFileInfo"
+    BEGIN
+        VALUE "Translation", 0x0409, 1200
+    END
+END

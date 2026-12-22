@@ -1,0 +1,33 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "PatternStudio: test JavaScript core",
+      "type": "process",
+      "command": "npm",
+      "windows": { "command": "npm.cmd" },
+      "args": ["test"],
+      "options": { "cwd": "${workspaceFolder}\\ui\\studio" },
+      "problemMatcher": [],
+      "group": "test"
+    },
+    {
+      "label": "PatternStudio: build WinUI app",
+      "type": "process",
+      "command": "pwsh",
+      "args": ["-NoProfile", "-File", "tools\\MSBuild.ps1", "ui\\PatternStudio.vcxproj", "/restore", "/p:Configuration=Debug", "/p:Platform=x64"],
+      "problemMatcher": "$msCompile",
+      "group": "build"
+    },
+    {
+      "label": "PatternStudio: test workspace in Edge",
+      "type": "process",
+      "command": "npm",
+      "windows": { "command": "npm.cmd" },
+      "args": ["run", "test:browser"],
+      "options": { "cwd": "${workspaceFolder}\\ui\\studio" },
+      "problemMatcher": [],
+      "group": "test"
+    }
+  ]
+}

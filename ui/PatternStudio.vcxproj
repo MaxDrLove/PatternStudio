@@ -1,0 +1,188 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project DefaultTargets="Build" ToolsVersion="Current"
+         xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup Label="ProjectConfigurations">
+    <ProjectConfiguration Include="Debug|x64">
+      <Configuration>Debug</Configuration><Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Release|x64">
+      <Configuration>Release</Configuration><Platform>x64</Platform>
+    </ProjectConfiguration>
+  </ItemGroup>
+  <PropertyGroup Label="Globals">
+    <ProjectGuid>{7DB90D6E-8414-4B81-BE10-C0C896B56776}</ProjectGuid>
+    <Keyword>Win32Proj</Keyword>
+    <RootNamespace>PatternStudio</RootNamespace>
+    <ProjectName>PatternStudio</ProjectName>
+    <WindowsTargetPlatformVersion>10.0.26100.0</WindowsTargetPlatformVersion>
+    <WindowsTargetPlatformMinVersion>10.0.19041.0</WindowsTargetPlatformMinVersion>
+    <WindowsPackageType>None</WindowsPackageType>
+    <AppContainerApplication>false</AppContainerApplication>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.Default.props" />
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <UseDebugLibraries>true</UseDebugLibraries>
+    <PlatformToolset>v145</PlatformToolset>
+    <CharacterSet>Unicode</CharacterSet>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <UseDebugLibraries>false</UseDebugLibraries>
+    <PlatformToolset>v145</PlatformToolset>
+    <WholeProgramOptimization>true</WholeProgramOptimization>
+    <CharacterSet>Unicode</CharacterSet>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.props" />
+  <ImportGroup Label="PropertySheets">
+    <Import Project="..\PatternStudio.props" />
+  </ImportGroup>
+  <PropertyGroup>
+    <CppWinRTEnabled>true</CppWinRTEnabled>
+    <UseWinUI>true</UseWinUI>
+    <WindowsAppSDKBootstrapInitialize Condition="'$(WindowsPackageType)' == 'None'">true</WindowsAppSDKBootstrapInitialize>
+    <OutDir>$(ProjectDir)..\build\ui\$(Configuration)\</OutDir>
+  </PropertyGroup>
+  <ItemDefinitionGroup>
+    <ClCompile>
+      <SDLCheck>true</SDLCheck>
+      <PreprocessorDefinitions>WIN32_LEAN_AND_MEAN;NOMINMAX;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+    </ClCompile>
+    <Link>
+      <SubSystem>Windows</SubSystem>
+      <AdditionalOptions Condition="'$(Configuration)' == 'Release'">/PDBALTPATH:$(TargetName).pdb %(AdditionalOptions)</AdditionalOptions>
+    </Link>
+  </ItemDefinitionGroup>
+  <ItemGroup>
+    <ResourceCompile Include="PatternStudio.rc" />
+    <None Include="Assets\PatternStudio.ico" />
+    <None Include="Assets\PatternStudio.svg" />
+    <None Include="studio\index.html" />
+    <None Include="studio\i18n.js" />
+    <None Include="studio\fr-FR.json" />
+    <None Include="studio\es-ES.json" />
+    <None Include="studio\de-DE.json" />
+    <None Include="studio\Privacy.language-*.txt" />
+    <None Include="studio\icons.json" />
+    <None Include="studio\tools\assets.mjs" />
+    <None Include="studio\tools\wardrobe.mjs" />
+    <None Include="..\examples\SeasonalWardrobe.patproj" />
+    <None Include="studio\style.css" />
+    <None Include="studio\studio.js" />
+    <None Include="studio\projectCore.js" />
+    <None Include="studio\starter.js" />
+    <None Include="studio\controls.js" />
+    <None Include="studio\library.js" />
+    <None Include="studio\mannequins.js" />
+    <None Include="studio\palette.js" />
+    <None Include="studio\mannequinView.js" />
+    <None Include="studio\tapes.js" />
+    <None Include="studio\measurements.js" />
+    <None Include="studio\media.js" />
+    <None Include="studio\clients.js" />
+    <None Include="studio\geometry.js" />
+    <None Include="studio\formula.js" />
+    <None Include="studio\cad.js" />
+    <None Include="studio\construction.js" />
+    <None Include="studio\builder.js" />
+    <None Include="studio\grading.js" />
+    <None Include="studio\cutting.worker.js" />
+    <None Include="studio\fitting.worker.js" />
+    <None Include="studio\workerTask.js" />
+    <None Include="studio\cutting.js" />
+    <None Include="studio\mannequin.js" />
+    <None Include="studio\assembly.js" />
+    <None Include="studio\placement.js" />
+    <None Include="studio\sewing.js" />
+    <None Include="studio\threads.js" />
+    <None Include="studio\embroidery.js" />
+    <None Include="studio\overlocker.js" />
+    <None Include="studio\textileLibrary.js" />
+    <None Include="studio\scene.js" />
+    <None Include="studio\fitting.js" />
+    <None Include="studio\surface.js" />
+    <None Include="studio\exchange.js" />
+    <None Include="studio\exchangeData.js" />
+    <None Include="studio\dxf.js" />
+    <None Include="studio\plotter.js" />
+    <None Include="studio\batch.js" />
+    <None Include="studio\browserExport.js" />
+    <None Include="studio\printing.js" />
+    <None Include="studio\workshop.js" />
+    <None Include="studio\production.js" />
+    <None Include="studio\productionCutting.js" />
+    <None Include="studio\workshopPack.js" />
+    <None Include="studio\workshopView.js" />
+    <None Include="studio\styling.js" />
+    <None Include="studio\sketchFigures.js" />
+    <None Include="studio\sketchLibrary.js" />
+    <None Include="studio\sketchPen.js" />
+    <None Include="studio\presentation.js" />
+    <None Include="studio\providers.js" />
+    <None Include="studio\collaboration.js" />
+    <None Include="studio\techpack.js" />
+    <None Include="studio\fittingNotes.js" />
+    <None Include="studio\package.json" />
+    <None Include="studio\package-lock.json" />
+    <None Include="studio\tests\studio.test.js" />
+    <None Include="studio\tests\legacyStarter.js" />
+    <None Include="studio\tests\browser.js" />
+    <None Include="studio\tests\native.js" />
+    <None Include="studio\tests\native.ps1" />
+    <None Include="studio\tests\nativeDialog.ps1" />
+    <None Include="App.xaml" />
+  </ItemGroup>
+  <ItemGroup>
+    <StudioSource Include="@(None->WithMetadataValue('Extension', '.js'));@(None->WithMetadataValue('Extension', '.json'))" />
+    <StudioAsset Include="..\examples\SeasonalWardrobe.patproj;studio\Privacy.language-en-US.txt;studio\Privacy.language-fr-FR.txt;studio\Privacy.language-es-ES.txt;studio\Privacy.language-de-DE.txt;Assets\PatternStudio.svg;studio\index.html;studio\style.css;studio\dist\studio.js;studio\dist\studio.js.LEGAL.txt;studio\dist\cutting.worker.js;studio\dist\fitting.worker.js;studio\dist\fitting.worker.js.LEGAL.txt">
+      <Link>studio\%(Filename)%(Extension)</Link>
+    </StudioAsset>
+    <StudioAsset Include="$(PkgMicrosoft_Web_WebView2)\LICENSE.txt;$(PkgMicrosoft_Web_WebView2)\NOTICE.txt">
+      <Link>studio\WebView2.%(Filename).txt</Link>
+    </StudioAsset>
+    <StudioAsset Include="$(PkgMicrosoft_WindowsAppSDK)\license.txt;$(PkgMicrosoft_WindowsAppSDK)\NOTICE.txt">
+      <Link>studio\WindowsAppSDK.%(Filename).txt</Link>
+    </StudioAsset>
+    <StudioAsset Include="$(CppWinRTPackageDir)LICENSE">
+      <Link>studio\CppWinRT.LICENSE.txt</Link>
+    </StudioAsset>
+    <StudioAsset Include="studio\node_modules\three\LICENSE">
+      <Link>studio\three.LICENSE.txt</Link>
+    </StudioAsset>
+    <StudioAsset Include="studio\node_modules\dxf-parser\LICENSE">
+      <Link>studio\dxf-parser.LICENSE.txt</Link>
+    </StudioAsset>
+    <StudioAsset Include="studio\node_modules\loglevel\LICENSE-MIT">
+      <Link>studio\loglevel.LICENSE.txt</Link>
+    </StudioAsset>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="App.xaml.cpp" />
+    <ClCompile Include="MainWindow.xaml.cpp" />
+    <ClCompile Include="ProjectFile.cpp" />
+    <ClCompile Include="main.cpp" />
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="App.xaml.h" />
+    <ClInclude Include="MainWindow.xaml.h" />
+    <ClInclude Include="ProjectFile.h" />
+  </ItemGroup>
+  <ItemGroup>
+    <PackageReference Include="Microsoft.WindowsAppSDK" Version="1.7.250909003" />
+    <PackageReference Include="Microsoft.Windows.CppWinRT" Version="2.0.250303.1" />
+  </ItemGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
+  <Target Name="RestoreStudio" Inputs="studio\package-lock.json;studio\package.json"
+          Outputs="studio\node_modules\.studio-restored">
+    <Exec WorkingDirectory="$(ProjectDir)studio" Command="npm ci --ignore-scripts --no-fund --no-audit" />
+    <Touch Files="studio\node_modules\.studio-restored" AlwaysCreate="true" />
+  </Target>
+  <Target Name="BundleStudio" DependsOnTargets="RestoreStudio"
+          Inputs="@(StudioSource);studio\node_modules\.studio-restored"
+          Outputs="studio\dist\studio.js;studio\dist\studio.js.LEGAL.txt;studio\dist\cutting.worker.js;studio\dist\fitting.worker.js;studio\dist\fitting.worker.js.LEGAL.txt">
+    <Exec WorkingDirectory="$(ProjectDir)studio" Command="npm run build" />
+  </Target>
+  <Target Name="BuildStudio" BeforeTargets="PrepareForBuild" DependsOnTargets="BundleStudio">
+    <Copy SourceFiles="@(StudioAsset)" DestinationFiles="@(StudioAsset->'$(OutDir)%(Link)')" SkipUnchangedFiles="true" />
+  </Target>
+</Project>

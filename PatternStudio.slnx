@@ -1,0 +1,14 @@
+<Solution>
+  <Configurations>
+    <BuildType Name="Debug" />
+    <BuildType Name="Release" />
+    <Platform Name="x64" />
+  </Configurations>
+  <Project Path="ui\PatternStudio.vcxproj" Id="7db90d6e-8414-4b81-be10-c0c896b56776" DefaultStartup="true" />
+  <Folder Name="/Solution Items/">
+    <File Path="PatternStudio.props" />
+    <File Path="README.fr.md" />
+    <File Path="tools\MSBuild.ps1" />
+    <File Path="examples\SeasonalWardrobe.patproj" />
+  </Folder>
+</Solution>

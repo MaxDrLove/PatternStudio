@@ -1,0 +1,19 @@
+PatternStudio – Datenschutzhinweis
+
+PatternStudio läuft auf Ihrem Windows-PC. Die bereitgestellte Anwendung benötigt kein Konto, zeigt keine Werbung, sendet keine Analysedaten an den Herausgeber und lädt Ihre Entwürfe nicht automatisch hoch.
+
+Lokale Dateien
+
+Ein Projekt kann ein ganzes Atelier enthalten: Schnitte, Körpermaße, Namen und Kontaktdaten von Kunden, Anprobenotizen, Fotos, importierte Meshes, Lieferanteninformationen, Projektverlauf und Anhänge. Alles wird gemeinsam in der Projektdatei gespeichert. Lokale Rollen steuern Arbeitsabläufe, sie sind keine Verschlüsselung. Speichern Sie private Dateien in einem geschützten Ordner. Wer ein Projekt erhält, kann möglicherweise den gesamten Inhalt lesen, einschließlich inaktiver Entwürfe und früherer Revisionen.
+
+Weitergabe und Löschen
+
+Prüfen Sie Dateien vor dem Teilen, Exportieren oder Drucken. Bibliotheksexporte enthalten Maße und können Kundendaten enthalten, wenn Sie diese Option wählen. Ausdrucke, Downloads, Berichte, Präsentationen und Sicherungen sind eigenständige Kopien. Löschen Sie nicht mehr benötigte Dateien und Kopien, auch in synchronisierten Ordnern und im Papierkorb. Durch die Deinstallation der App werden außerhalb der App gespeicherte Dokumente nicht gelöscht.
+
+Netzwerkzugriff
+
+Die saisonalen Beispiele sind lokal enthalten. Wenn Sie im Moodboard „Von URL importieren“ wählen, fordert die App ein Bild von der eingegebenen HTTPS-Adresse an. Diese Website kann Ihre IP-Adresse, die angeforderte URL und Browserinformationen erhalten. Die Anfrage enthält keine Anmeldedaten, keinen Referrer und nicht Ihr Projekt. Verwenden Sie lokale Bilder, um diese Anfrage zu vermeiden.
+
+Windows und die Microsoft Edge WebView2-Laufzeit können je nach Systemeinstellungen und gemäß der Microsoft-Datenschutzerklärung Caches führen, nach Updates suchen oder Diagnosedaten erfassen: https://privacy.microsoft.com/privacystatement. In der bereitgestellten Version ist kein externer KI-, Veröffentlichungs- oder Synchronisierungsdienst aktiviert. Separat installierte Integrationen können eigene Datenpraktiken haben.
+
+Dieser Hinweis ist eine Übersetzung; bei Abweichungen gilt die englische Fassung.

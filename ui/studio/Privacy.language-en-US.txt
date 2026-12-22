@@ -1,0 +1,17 @@
+PatternStudio privacy notice
+
+PatternStudio runs on your Windows PC. The supplied application does not require an account, serve ads, send analytics to the publisher, or automatically upload your designs.
+
+Local files
+
+A project may contain an entire workshop: patterns, body measurements, client names and contact details, fitting notes, photos, imported meshes, supplier information, project history and attachments. They are saved together in the project file. Local roles are workflow controls, not encryption. Store private files in a protected folder. Anyone who receives a project may be able to read all its contents, including inactive designs and earlier revisions.
+
+Sharing and deletion
+
+Review files before sharing, exporting or printing. Library exports include measurements and can include client records if you select that option. Prints, downloads, reports, presentations and backups are separate copies. Delete files and copies you no longer need, including copies in synchronized folders and the Recycle Bin. Uninstalling the app does not erase documents you saved outside the app.
+
+Network access
+
+The seasonal examples are included locally. If you choose Import from URL in Moodboard, the app requests an image from the HTTPS address you entered. That site may receive your IP address, the requested URL and browser information. The request omits credentials and the referrer and does not include your project. Use local images to avoid that request.
+
+Windows and the Microsoft Edge WebView2 runtime may maintain caches, check for updates or collect diagnostics according to your system settings and Microsoft's privacy statement: https://privacy.microsoft.com/privacystatement. No external AI, publishing or synchronization service is enabled in the supplied build. Separately installed integrations may have their own data practices.

@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en-US">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; connect-src 'self' https: data: blob:; img-src 'self' data: blob:; style-src 'self' 'unsafe-inline'; object-src 'none'; base-uri 'none'">
+<title>PatternStudio</title>
+<link rel="stylesheet" href="style.css">
+<header class="studio-toolbar">
+  <div class="studio-identity">
+    <strong><img src="PatternStudio.svg" alt="" width="31" height="31">PatternStudio</strong>
+    <span id="title"></span><span id="role"></span>
+  </div>
+  <div class="studio-preferences" role="group" aria-label="Workspace settings">
+    <select id="mode" aria-label="Workspace mode"></select>
+    <select id="theme" aria-label="Theme"></select>
+    <select id="locale" aria-label="Language"></select>
+    <select id="units" aria-label="Display units"></select>
+  </div>
+  <div class="studio-commands">
+    <div role="group" aria-label="File actions">
+      <button id="open-project" aria-keyshortcuts="Control+O">Open project</button>
+      <button id="save-project" aria-keyshortcuts="Control+S">Save project</button>
+      <button id="save-project-as" aria-keyshortcuts="Control+Shift+S">Save project as</button>
+      <button id="print">Print</button>
+    </div>
+    <div role="group" aria-label="Editing actions">
+      <button id="undo">Undo</button><button id="redo">Redo</button>
+      <button id="cancel">Discard changes</button><button id="apply">Apply to pattern</button>
+    </div>
+  </div>
+</header>
+<nav></nav>
+<main><aside></aside><div id="sidebar-resizer" role="separator" aria-label="Resize sidebar" aria-orientation="vertical" aria-valuemin="240" aria-valuenow="360" tabindex="0"></div><section></section></main>
+<footer role="status">Loading the local studio…</footer>
+<script src="studio.js" type="module"></script>
+</html>

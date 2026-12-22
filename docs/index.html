@@ -1,0 +1,93 @@
+---
+layout: null
+---
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="PatternStudio, atelier Windows pour le patronage, l’essayage 3D, la broderie et la préparation de la coupe.">
+  <title>PatternStudio — Du patron à l’atelier</title>
+  <style>
+    *{box-sizing:border-box}
+    body{margin:0;background:#f7f5ef;color:#172823;font:1rem/1.6 system-ui,sans-serif}
+    a{color:inherit;text-underline-offset:.2em}
+    a:focus-visible{outline:3px solid #bd7624;outline-offset:4px}
+    .wrap{width:min(68rem,calc(100% - 2rem));margin-inline:auto}
+    header{background:#16332b;color:#f8faf2}
+    nav,.actions{display:flex;flex-wrap:wrap;align-items:center;gap:.7rem 1rem}
+    nav{justify-content:space-between;padding-block:1rem;border-bottom:1px solid #ffffff3d}
+    nav strong{font-size:1.15rem;letter-spacing:.03em}
+    .hero{padding-block:clamp(2rem,7vw,5.5rem);max-width:49rem}
+    .eyebrow{font-size:.82rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:#b5e5d3}
+    h1,h2,h3,p{margin:0}
+    h1{font-size:clamp(2.35rem,6.8vw,5.1rem);line-height:1.03;letter-spacing:-.055em;margin-block:.6rem 1rem}
+    h2{font-size:clamp(1.55rem,4vw,2.1rem);line-height:1.2}
+    .hero p:not(.eyebrow){max-width:38rem;color:#deeee7}
+    .actions{margin-top:1.5rem}
+    nav .actions{margin-top:0}
+    .button{display:inline-block;padding:.65rem .95rem;border:1px solid #b5e5d3;border-radius:.45rem;font-weight:650;text-decoration:none}
+    .button.primary{background:#b5e5d3;color:#132b24}
+    .button:hover{text-decoration:underline}
+    main{padding-block:clamp(1.7rem,5vw,3.8rem);display:grid;gap:2.5rem}
+    section>p,section>ol{margin-top:.65rem}
+    .features{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,14rem),1fr));gap:.9rem;margin-top:1rem}
+    article{border:1px solid #c9d6cd;border-radius:.8rem;background:#fff;padding:1rem}
+    article h3{margin-block:.35rem;color:#1b4335;font-size:1.1rem}
+    article span{color:#516a60;font-weight:700;font-size:.8rem}
+    .local{padding:1.2rem;border-inline-start:4px solid #356c57;background:#e6eee6}
+    footer{border-top:1px solid #c9d6cd;padding-block:1.3rem;font-size:.9rem}
+  </style>
+</head>
+<body>
+  <header>
+    <div class="wrap">
+      <nav aria-label="Navigation">
+        <strong>PatternStudio</strong>
+        <div class="actions">
+          <a href="#atelier">Fonctionnalités</a>
+          <a href="#demarrer">Démarrer</a>
+          {% if site.github.repository_url %}<a href="{{ site.github.repository_url }}">GitHub</a>{% endif %}
+        </div>
+      </nav>
+      <div class="hero">
+        <p class="eyebrow">Atelier de couture numérique · Windows x64</p>
+        <h1>Du patron à l’atelier</h1>
+        <p>Dessinez vos pièces, essayez le vêtement en 3D et préparez la coupe, la broderie et les dossiers techniques dans un même projet.</p>
+        <div class="actions">
+          <a class="button primary" href="#demarrer">Découvrir PatternStudio</a>
+          {% if site.github.repository_url %}<a class="button" href="{{ site.github.repository_url }}/blob/HEAD/README.fr.md">Lire le guide</a>{% endif %}
+        </div>
+      </div>
+    </div>
+  </header>
+  <main class="wrap">
+    <section id="atelier" aria-labelledby="titre-atelier">
+      <h2 id="titre-atelier">Quatre étapes, un seul projet</h2>
+      <div class="features">
+        <article><span>01</span><h3>Patronage 2D</h3><p>Tracez les pièces, contrôlez les coutures, graduez les tailles et imprimez à l’échelle.</p></article>
+        <article><span>02</span><h3>Essayage 3D</h3><p>Comparez l’ajustement estimé sur un mannequin et visualisez vos tissus, fils et broderies.</p></article>
+        <article><span>03</span><h3>Broderie</h3><p>Dessinez sur grille, composez avec les étampes et les bordures, puis exportez en Tajima DST.</p></article>
+        <article><span>04</span><h3>Production</h3><p>Préparez le placement de coupe, suivez le stock et rassemblez les livrables techniques.</p></article>
+      </div>
+    </section>
+    <section id="demarrer" aria-labelledby="titre-demarrer">
+      <h2 id="titre-demarrer">Essayer un premier projet</h2>
+      <ol>
+        <li>Pour Windows x64, utilisez le ZIP portable s’il est disponible dans les Releases, ou compilez depuis les sources avec Visual Studio.</li>
+        <li>Dans le menu <strong>Language</strong>, choisissez <strong>Français</strong>.</li>
+        <li>Dans le <strong>Tableau de bord</strong>, ouvrez les <strong>Exemples de saison</strong> et choisissez <strong>Ouvrir une copie</strong>.</li>
+      </ol>
+      {% if site.github.repository_url %}
+      <p><a href="{{ site.github.repository_url }}/releases">Voir les Releases GitHub</a> · <a href="{{ site.github.repository_url }}/blob/HEAD/README.md#compiler-depuis-les-sources">Compiler depuis les sources</a></p>
+      {% endif %}
+    </section>
+    <section class="local" aria-labelledby="titre-ia">
+      <h2 id="titre-ia">Vos projets restent locaux</h2>
+      <p>PatternStudio ne nécessite ni compte ni serveur. GitHub Copilot a aidé au développement et à la documentation ; aucun service d’IA externe n’est activé dans l’application fournie.</p>
+      {% if site.github.repository_url %}<p><a href="{{ site.github.repository_url }}/blob/HEAD/ui/studio/Privacy.language-fr-FR.txt">Lire l’avis de confidentialité</a></p>{% endif %}
+    </section>
+  </main>
+  <footer><div class="wrap">PatternStudio · Vérifiez les mesures, l’impression et les réglages sur un échantillon avant fabrication.</div></footer>
+</body>
+</html>

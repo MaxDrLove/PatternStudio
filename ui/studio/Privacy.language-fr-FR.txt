@@ -1,0 +1,17 @@
+Confidentialité dans PatternStudio
+
+PatternStudio fonctionne sur votre PC Windows. L’application fournie ne nécessite pas de compte, ne diffuse pas de publicité, n’envoie pas de statistiques à l’éditeur et ne transfère pas automatiquement vos créations.
+
+Fichiers locaux
+
+Un projet peut contenir tout un atelier : patrons, mensurations, noms et coordonnées de clients, notes d’essayage, photos, maillages importés, renseignements sur les fournisseurs, historique et pièces jointes. Ces données sont enregistrées ensemble. Les rôles locaux organisent le travail, mais ne chiffrent pas les fichiers. Conservez vos fichiers privés dans un dossier protégé. Le destinataire d’un projet peut potentiellement lire tout son contenu, y compris les créations inactives et les anciennes révisions.
+
+Partage et suppression
+
+Vérifiez vos fichiers avant tout partage, export ou impression. Les bibliothèques exportées incluent les mensurations et peuvent contenir les fiches clients si vous cochez cette option. Les impressions, téléchargements, rapports, présentations et sauvegardes sont des copies distinctes. Supprimez les fichiers et les copies devenus inutiles, y compris dans les dossiers synchronisés et la corbeille. La désinstallation ne supprime pas les documents enregistrés en dehors de l’application.
+
+Accès réseau
+
+Les exemples saisonniers sont intégrés. Si vous importez une image par URL dans le tableau d’inspiration, l’application la demande au site HTTPS indiqué. Ce site peut recevoir votre adresse IP, l’URL demandée et des informations sur le navigateur. La requête n’inclut ni identifiants, ni référent, ni projet. Utilisez des images locales pour éviter cette requête.
+
+Windows et le moteur Microsoft Edge WebView2 peuvent conserver des caches, rechercher des mises à jour ou recueillir des diagnostics selon vos paramètres et la déclaration de confidentialité de Microsoft : https://privacy.microsoft.com/privacystatement. Aucun service externe d’IA, de publication ou de synchronisation n’est activé dans la version fournie. Les intégrations ajoutées séparément peuvent avoir leurs propres pratiques.

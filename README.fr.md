@@ -50,13 +50,20 @@ les fichiers projet UTF-8 jusqu'à 128 Mio. Le tracé sur image
 et l'étalonnage à deux points sont conservés ; l'ancienne API de contours OpenCV
 n'était pas utilisée par le studio.
 
-### Créer un ZIP portable Windows
+### Créer un installateur ou un ZIP portable Windows
 
 Exécuter `.\tools\Build-Release.ps1` dans PowerShell 7.2 ou plus récent. Le
 [script](tools/Build-Release.ps1) compile en Release x64 et écrit le ZIP et
 sa somme SHA-256 dans `build\release`, sans dépendre de fichiers de publication.
 Extraire le ZIP au complet, puis lancer `PatternStudio.exe`. Les prérequis
 sont rappelés dans [`Getting-Started.txt`](tools/Getting-Started.txt).
+
+Avec [Inno Setup 6](https://jrsoftware.org/isinfo.php), utiliser
+`.\tools\Build-Release.ps1 -Installer` pour générer aussi `*-setup.exe` et sa
+somme SHA-256 dans le même dossier. L'installateur non signé installe l'application
+pour l'utilisateur Windows courant, crée un raccourci dans le menu Démarrer
+et permet la désinstallation depuis les Paramètres Windows. Les composants
+Microsoft indiqués dans le guide de démarrage restent nécessaires.
 
 ## Essayer la garde-robe
 

@@ -1,5 +1,5 @@
-Third-party notices for the PatternStudio Windows ZIP
-====================================================
+Third-party notices for the PatternStudio Windows release
+========================================================
 
 fflate
 Copyright (c) 2026 Arjun Barrett
